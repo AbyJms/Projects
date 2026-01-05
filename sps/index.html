@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h2 class="title" id="title">
+        STONE <span class="highlight">PAPER</span> SCISSORS
+        <span class="highlight">1v1</span>
+      </h2>
+      <p class="sub-title" id="sub-title">Choose your weapon to start!</p>
+
+      <div id="playerNumber" class="playerNumber"></div>
+
+      <div class="weapons" id="weapons">
+        <button class="choice-btn rock" id="rock">
+          <div class="emoji">🪨</div>
+          <span>Rock</span>
+          <span class="key-hint">'A' / '←'</span>
+        </button>
+
+        <button class="choice-btn paper" id="paper">
+          <div class="emoji">📃</div>
+          <span>Paper</span>
+          <span class="key-hint">'S' / '↓'</span>
+        </button>
+
+        <button class="choice-btn scissors" id="scissors">
+          <div class="emoji">✂️</div>
+          <span>Scissors</span>
+          <span class="key-hint">'D' / '→'</span>
+        </button>
+      </div>
+
+      <div id="resultText" class="result-text"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
